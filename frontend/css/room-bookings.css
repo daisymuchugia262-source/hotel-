@@ -1,0 +1,48 @@
+.independent-scroll-grid,
+.item-grid,
+.table-grid,
+.independent-scroll-region {
+  max-height: min(72vh, 760px);
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-gutter: stable;
+}
+
+.independent-scroll-grid,
+.item-grid,
+.table-grid {
+  align-content: start;
+}
+
+.independent-scroll-region {
+  width: 100%;
+}
+
+.independent-scroll-region > .list {
+  margin: 0;
+}
+
+.room-card.room-booked {
+  border-color: #e5b0aa;
+}
+
+.room-stay {
+  min-height: 0 !important;
+}
+
+.room-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.room-actions:empty {
+  display: none;
+}
+
+.room-actions .primary,
+.room-actions .secondary {
+  flex: 1;
+}

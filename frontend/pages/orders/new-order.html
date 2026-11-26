@@ -1,0 +1,20 @@
+<div>
+  <h1 class="text-2xl font-bold mb-4">New Order</h1>
+  <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+    <div class="lg:col-span-2 bg-white rounded shadow p-4">
+      <h2 class="font-semibold mb-2">Cart</h2>
+      <div id="cart-list" class="space-y-2"></div>
+      <div class="mt-4 text-right font-bold text-lg">Total: <span id="cart-total">KES 0.00</span></div>
+    </div>
+    <div class="bg-white rounded shadow p-4">
+      <h2 class="font-semibold mb-2">Actions</h2>
+      <button id="submit-order" class="w-full bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded">
+        Place order
+      </button>
+      <button id="clear-cart" class="w-full mt-2 border border-red-300 text-red-600 hover:bg-red-50 px-4 py-2 rounded">
+        Clear cart
+      </button>
+    </div>
+  </div>
+  <script type="module" data-page-module="js/pages/orders.js"></script>
+</div>
